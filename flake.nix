@@ -24,6 +24,7 @@
       { flake-parts-lib, ... }:
       let
         pre-commit-module = flake-parts-lib.importApply ./modules/pre-commit.nix { inherit inputs; };
+        python-module = flake-parts-lib.importApply ./modules/python { inherit inputs; };
         rust-module = flake-parts-lib.importApply ./modules/rust { inherit inputs; };
       in
       {
@@ -47,6 +48,7 @@
 
         flake.flakeModule = {
           pre-commit = pre-commit-module;
+          python = python-module;
           rust = rust-module;
         };
       }

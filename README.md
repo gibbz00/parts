@@ -8,6 +8,10 @@ Pulls in the [git-hooks](https://flake.parts/options/git-hooks-nix.html) flake p
 
 pre-commit checks will also be made part of the flake checks.
 
+#### `python`
+
+Includes `uv` and uses ruff for lint and formatting pre-commit hooks.
+
 #### `rust`
 
 Pulls in [crane](https://crane.dev) as the nix bridge for integrating with cargo.
